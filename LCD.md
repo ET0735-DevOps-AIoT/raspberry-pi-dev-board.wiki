@@ -1,4 +1,12 @@
-LCD
+#LCD
+
+This is a short Wiki on how to use the LCD on the Raspberry Pi Development Board
+
+## Hardware Circuit
+
+## Python HAL Driver examples
+
+### Initialization, Clear LCD screen and Displaying Text on LCD screen
 
 ```python
 import hal_lcd as LCD
