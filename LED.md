@@ -6,6 +6,8 @@
 
 ```python
 import hal_led as led
+
+def main():
     # Initialize LED HAL driver 
     led.init()
 
