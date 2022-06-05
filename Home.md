@@ -2,7 +2,7 @@
 
 ## Raspberry Pi Development Board 
 
-### 1. LED
+### [1. LED](https://github.com/ET0735-DevOps-AIoT/mini-project-resources/wiki/LED)
 ### 2. LCD
 ### 3. Keypad
 ### 4. Servo Motor
