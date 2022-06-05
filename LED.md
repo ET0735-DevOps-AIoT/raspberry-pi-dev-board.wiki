@@ -1,5 +1,5 @@
-#LED demo
+# LED demo
 
-##Hardware Circuit
+## Hardware Circuit
 
-##Python HAL Driver example
+## Python HAL Driver example
