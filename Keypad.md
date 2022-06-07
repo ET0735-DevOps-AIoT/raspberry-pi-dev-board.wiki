@@ -24,4 +24,8 @@ def key_pressed(key):
 def main():
     #Initialize the HAL keypad driver
     keypad.init()
+    
+    #Start the keypad scanning and pass the callback function "key_pressed" which will be called when any key is pressed
+    keypad.get_key(key_pressed)
+
 ```
