@@ -1,6 +1,6 @@
 # Keypad
 
-This is a short Wiki on how to use the Keypad on the Raspberry Pi Development Board
+The Keypad is connected to the Raspberry Pi using a key matrix circuit of 3 columns and 4 rows and interfaced using the GPIO Python library.
 
 ## Hardware Circuit
 
@@ -11,6 +11,17 @@ This is a short Wiki on how to use the Keypad on the Raspberry Pi Development Bo
 ```python
 import hal_keypad as keypad
 
-def main():
+#Call back function invoked when any key on keypad is pressed
+def key_pressed(key):
+    global lcd
 
+    password.append(key)
+
+    print(password)
+
+    lcd.lcd_display_string(str(key), 2);
+
+def main():
+    #Initialize the HAL keypad driver
+    keypad.init()
 ```
