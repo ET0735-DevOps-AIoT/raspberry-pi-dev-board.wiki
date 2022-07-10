@@ -28,9 +28,9 @@ In the calling main function, the get_key function is invoked with the callback 
 ```python
 def main():
     #Initialize the HAL keypad driver
-    keypad.init()
+    keypad.init(key_pressed)
     
-    #Start the keypad scanning and pass the callback function "key_pressed" which will be called when any key is pressed
-    keypad.get_key(key_pressed)
+    #Start the keypad scanning which will run forever in an infinite while(True) loop
+    keypad.get_key()
 
 ```
