@@ -3,6 +3,7 @@
   * [[LED]]
   * [[LCD]]
   * [[Keypad]]
+  * [[RFID Card Reader]]
   * [[Buzzer]]
   * [[Rain Sensor]]
   * [[IR Sensor]]
