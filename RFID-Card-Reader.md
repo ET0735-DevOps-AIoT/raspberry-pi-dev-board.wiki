@@ -7,7 +7,7 @@ The RFID RC522 module is connected to the Raspberry Pi via SPI.
 ## Python HAL Driver examples
 
 ### Initialization for RFID Card Reder
-TBD
+Import the hal_rfid_reader library for the RFID RC522 module
 
 ```python
 from hal import hal_rfid_reader
