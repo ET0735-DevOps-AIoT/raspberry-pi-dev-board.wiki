@@ -18,6 +18,9 @@ from hal import hal_rfid_reader
 
 ```python
 def main():
+
+   reader = rfid_reader.init()
+
    while True:
         id = reader.read_id_no_block()
         id = str(id)
