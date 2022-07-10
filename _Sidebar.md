@@ -5,7 +5,7 @@
   * [[Keypad]]
   * [[RFID Card Reader]]
   * [[Buzzer]]
-  * [[Rain Sensor]]
+  * [[Moisture Sensor]]
   * [[IR Sensor]]
   * [[Ultrasonic Sensor]]
   * [[DHT11 Temperature and Humidity Sensor]]
