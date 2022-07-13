@@ -10,7 +10,7 @@ The RFID RC522 module is connected to the Raspberry Pi via SPI.
 Import the hal_rfid_reader library for the RFID RC522 module
 
 ```python
-from hal import hal_rfid_reader
+from hal import hal_rfid_reader as rfid_reader
 
 ```
 
