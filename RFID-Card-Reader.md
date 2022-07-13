@@ -22,7 +22,7 @@ def main():
    reader = rfid_reader.init()
 
    while True:
-        id = reader.read_id_no_block()
+        id = rfid_reader.read_id_no_block()
         id = str(id)
 
         print("RFID card ID = " + id)
