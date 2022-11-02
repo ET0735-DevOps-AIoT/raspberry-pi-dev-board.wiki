@@ -5,7 +5,7 @@ Ultrasonic Sensor
 ## Python HAL Driver example
 
 ```python
-import hal_led as led
+import hal_usonic as led
 
 def main():
     # Initialize Ultrasonic Sensor HAL driver 
