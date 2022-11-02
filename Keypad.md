@@ -13,6 +13,9 @@ The HAL keypad driver uses a callback mechanism to notify the application when a
 from threading import Thread
 import hal import hal_keypad as keypad
 
+#Empty list to store sequence of keypad presses 
+password = []
+
 #Call back function invoked when any key on keypad is pressed
 def key_pressed(key):
     password.append(key)
