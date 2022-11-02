@@ -10,17 +10,15 @@ The Keypad is connected to the Raspberry Pi using a key matrix circuit of 3 colu
 The HAL keypad driver uses a callback mechanism to notify the application when a key has been pressed.
 
 ```python
-import hal_keypad as keypad
+from threading import Thread
+import hal import hal_keypad as keypad
 
 #Call back function invoked when any key on keypad is pressed
 def key_pressed(key):
-    global lcd
-
     password.append(key)
 
     print(password)
 
-    lcd.lcd_display_string(str(key), 2);
 ```
 
 In the calling main function, a new Python Thread can be used to run the keypad scanning 
