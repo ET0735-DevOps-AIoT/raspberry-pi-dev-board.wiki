@@ -17,7 +17,7 @@
 |Temperature / Humidity Sensor|GPI021|40|
 |LCD|GPI02 (I2C SDA1)<br />GPIO3 (I2C SCL1) |3 (I2C SDA1)<br />5 (I2C SCL1)|
 |3 Axis Accelerometer||
-|ADC||
+|ADC| GPIO8 (SPI0_CE0_N) <br />GPIO 11 (SPI0_SCLK)<br /> GPIO9 (SPI0_MISO)<br />GPIO10 (SPI0_MOSI) |
 |RFID Reader||
 
 
