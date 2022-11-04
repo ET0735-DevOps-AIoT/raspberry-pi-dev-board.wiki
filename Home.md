@@ -1,15 +1,15 @@
 # Raspberry Pi Development Board 
 
 ##### Table of Contents  
-[Headers](#rpi_dev_board)  
-[Emphasis](#emphasis)  
+[Raspberry Pi Development Board](#rpi_dev_board)  
+[Pin Assignment Mapping](#pin_assignment)  
 ...snip...    
 <a name="rpi_dev_board"/>
 ## Raspberry Pi Development Board
 
 ![Raspberry Pi Development Board](https://raw.githubusercontent.com/ET0735-DevOps-AIoT/mini-project-resources/master/RPi_DevBoard.png)
 
-
+<a name="pin_assignment"/>
 ## Pin Assignment Mapping
 
 | Sensor / Actuator  | GPIO Pin | Physical Pin |
