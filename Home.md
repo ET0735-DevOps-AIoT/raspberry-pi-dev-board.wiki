@@ -6,8 +6,20 @@
 
 | Sensor / Actuator  | GPIO Pin | Physical Pin |
 | ------------- | ------------- |--------------|
-| Content Cell  | Content Cell  ||
-| Content Cell  | Content Cell  ||
+| LED  | Content Cell  ||
+| Buzzer  | Content Cell  ||
+| Slide Switch||
+|Moisture Sensor||
+|IR Sensor||
+|DC Motor||
+|Servo Motor||
+|Ultrasonic Sensor||
+|Temperature / Humidity Sensor||
+|LCD||
+|3 Axis Accelerometer||
+|ADC||
+|RFID Reader||
+
 
 
  
