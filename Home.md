@@ -6,16 +6,16 @@
 
 | Sensor / Actuator  | GPIO Pin | Physical Pin |
 | ------------- | ------------- |--------------|
-| LED  | Content Cell  ||
-| Buzzer  | Content Cell  ||
-| Slide Switch||
-|Moisture Sensor||
-|IR Sensor||
-|DC Motor||
-|Servo Motor||
-|Ultrasonic Sensor||
-|Temperature / Humidity Sensor||
-|LCD||
+| LED  | GPIO24 ||
+| Buzzer  | GPI018  ||
+| Slide Switch|GPI022|
+|Moisture Sensor|GPI04|
+|IR Sensor|GPI017|
+|DC Motor|GPI023|
+|Servo Motor|GPI026|
+|Ultrasonic Sensor|GPI025|
+|Temperature / Humidity Sensor|GPI0|
+|LCD|GPI0|
 |3 Axis Accelerometer||
 |ADC||
 |RFID Reader||
