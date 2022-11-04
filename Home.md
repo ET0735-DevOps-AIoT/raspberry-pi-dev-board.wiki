@@ -6,15 +6,15 @@
 
 | Sensor / Actuator  | GPIO Pin | Physical Pin |
 | ------------- | ------------- |--------------|
-| LED  | GPIO24 ||
-| Buzzer  | GPI018  ||
-| Slide Switch|GPI022|
-|Moisture Sensor|GPI04|
-|IR Sensor|GPI017|
-|DC Motor|GPI023|
-|Servo Motor|GPI026|
-|Ultrasonic Sensor|Trigger pin = GPI025 <br />Echo pin = GPIO27|
-|Temperature / Humidity Sensor|GPI0|
+| LED  | GPIO24 |18|
+| Buzzer  | GPI018  |12|
+| Slide Switch|GPI022|15|
+|Moisture Sensor|GPI04|7|
+|IR Sensor|GPI017|11|
+|DC Motor|GPI023|16|
+|Servo Motor|GPI026|37|
+|Ultrasonic Sensor|GPI025 (Trigger) <br />GPIO27 (Echo)|22 (Trigger) <br />13 (Echo)|
+|Temperature / Humidity Sensor|GPI021|40|
 |LCD|GPI0|
 |3 Axis Accelerometer||
 |ADC||
