@@ -9,6 +9,9 @@
 
 ![Raspberry Pi Development Board](https://raw.githubusercontent.com/ET0735-DevOps-AIoT/mini-project-resources/master/RPi_DevBoard.png)
 
+
+## Pin Assignment Mapping
+
 | Sensor / Actuator  | GPIO Pin | Physical Pin |
 | ------------- | ------------- |--------------|
 | LED  | GPIO24 |18|
