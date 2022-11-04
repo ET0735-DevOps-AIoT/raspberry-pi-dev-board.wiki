@@ -1,4 +1,4 @@
-#LCD
+# LCD
 
 This is a short Wiki on how to use the LCD on the Raspberry Pi Development Board
 
