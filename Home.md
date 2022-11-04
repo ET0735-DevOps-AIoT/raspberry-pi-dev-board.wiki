@@ -3,7 +3,7 @@
 ##### Table of Contents  
 [Raspberry Pi Development Board](#rpi_dev_board)  
 [Pin Assignment Mapping](#pin_assignment)  
-...snip...    
+
 <a name="rpi_dev_board"/>
 ## Raspberry Pi Development Board
 
