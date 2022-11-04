@@ -13,7 +13,7 @@
 |IR Sensor|GPI017|
 |DC Motor|GPI023|
 |Servo Motor|GPI026|
-|Ultrasonic Sensor|GPI025|
+|Ultrasonic Sensor|Trigger pin = GPI025 <br />Echo pin = GPIO27|
 |Temperature / Humidity Sensor|GPI0|
 |LCD|GPI0|
 |3 Axis Accelerometer||
