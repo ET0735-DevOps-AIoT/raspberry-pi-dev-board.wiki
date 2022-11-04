@@ -1,7 +1,7 @@
 # Raspberry Pi Development Board 
 
 ##### Table of Contents  
-[Headers](#headers)  
+[Headers](#rpi_dev_board)  
 [Emphasis](#emphasis)  
 ...snip...    
 <a name="rpi_dev_board"/>
