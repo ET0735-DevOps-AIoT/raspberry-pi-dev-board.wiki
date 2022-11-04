@@ -4,12 +4,12 @@
 [Raspberry Pi Development Board](#rpi_dev_board)  
 [Pin Assignment Mapping](#pin_assignment)  
 
-<a name="rpi_dev_board"/>
+<a name="rpi_dev_board"></a>
 ## Raspberry Pi Development Board
 
 ![Raspberry Pi Development Board](https://raw.githubusercontent.com/ET0735-DevOps-AIoT/mini-project-resources/master/RPi_DevBoard.png)
 
-<a name="pin_assignment"/>
+<a name="pin_assignment"></a>
 ## Pin Assignment Mapping
 
 | Sensor / Actuator  | GPIO Pin | Physical Pin |
