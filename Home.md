@@ -13,7 +13,7 @@
 |IR Sensor|GPI017|11|
 |DC Motor|GPI023|16|
 |Servo Motor|GPI026|37|
-|Keypad| GPIO6/GPIO20/GPIO19/GPIO13 (Rows) <br />12/5/16 (Columns)|
+|Keypad| GPIO6 / GPIO20 / GPIO19 / GPIO13 (Rows) <br />GPIO12 / GPIO5 / GPIO16 (Columns)|31 / 38 / 35 / 33 (Rows) <br />32 / 29 / 26 (Columns)|
 |Ultrasonic Sensor|GPI025 (Trigger) <br />GPIO27 (Echo)|22 (Trigger) <br />13 (Echo)|
 |Temperature / Humidity Sensor|GPI021|40|
 |LCD|GPI02 (I2C SDA1)<br />GPIO3 (I2C SCL1) |3 (I2C SDA1)<br />5 (I2C SCL1)|
